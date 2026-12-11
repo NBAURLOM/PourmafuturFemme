@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17131d">
+<title>Une petite parenthèse pour Priscilla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"><i id="bar"></i></div>
+<header><span>UNE PETITE PARENTHÈSE · POUR PRISCILLA</span><button id="music">♫ Ambiance</button></header>
+<main>
+<section class="screen active" id="p1"><div class="panel hero">
+<div class="sparkle">✦ &nbsp; ✧ &nbsp; ✦</div><small>AVANT DE COMMENCER…</small>
+<h1>Une petite<br><em>parenthèse.</em></h1>
+<p class="opening">J'ai préparé ce petit site depuis ce matin. À toi de me croire ou non, Priscilla. 😌</p>
+<p>On se connaît à peine, alors je ne vais pas faire comme si on avait déjà écrit toute une histoire. J'avais simplement envie de te proposer une façon un peu différente de faire connaissance : quelques questions, des petits choix et deux ou trois surprises.</p>
+<p class="hand">Aucune bonne ou mauvaise réponse. Sois juste toi-même. ♡</p>
+<button class="next" data-to="p2">Bon… je découvre ? <b>→</b></button>
+</div></section>
+
+<section class="screen" id="p2"><div class="panel">
+<small>01 · PREMIÈRE IMPRESSION</small><h2>Faisons connaissance, Priscilla.</h2><p>On commence tranquillement. Réponds avec autant de détails que tu veux.</p>
+<label>Si tu devais te décrire en trois mots ?</label><input data-k="troisMots" placeholder="Trois mots qui te ressemblent…">
+<label>Qu'est-ce qui te fait rire à tous les coups ?</label><textarea data-k="rire" placeholder="Une situation, une personne, un humour particulier…"></textarea>
+<label>Quel est ton petit plaisir quotidien ?</label><input data-k="plaisir" placeholder="Un café, une chanson, dormir…">
+<label>Quand tu as du temps libre, tu aimes…</label><textarea data-k="loisirs" placeholder="Raconte-moi un peu…"></textarea>
+<label>Tu es plutôt…</label><div class="choices"><button data-k="temperament" data-v="Spontanée">🎲 Spontanée</button><button data-k="temperament" data-v="Organisée">📅 Organisée</button><button data-k="temperament" data-v="Un mélange des deux">✨ Un mélange des deux</button></div>
+<label>Une chose que tu aimerais absolument vivre ou accomplir ?</label><textarea data-k="reve" placeholder="Un rêve, un projet, un voyage…"></textarea>
+<button class="next" data-to="p3">Je continue →</button>
+</div></section>
+
+<section class="screen" id="p3"><div class="panel">
+<small>02 · CHOISIS SANS TROP RÉFLÉCHIR</small><h2>Les petits dilemmes.</h2><p>Ton premier instinct est sûrement le bon. 👀</p>
+<div id="dilemmas"></div>
+<div class="tease-box"><small>QUESTION TRÈS SÉRIEUSE</small><h3>Tu crois vraiment être prête pour la suite ?</h3><button id="teaseBtn" class="tease-button">Évidemment 😌</button>
+<div id="chimpReveal" class="chimp-reveal"><img src="assets/singe-surprise.webp" alt="Surprise, le singe"><p>Contrôle qualité validé. Tu peux continuer. 🐒</p></div></div>
+<button class="next" data-to="p4">Ouvrir les enveloppes →</button>
+</div></section>
+
+<section class="screen" id="p4"><div class="panel">
+<small>03 · LES ENVELOPPES MYSTÈRES</small><h2>À toi de choisir.</h2><p>Trois enveloppes, trois ambiances. Tu peux les ouvrir dans l'ordre que tu veux.</p>
+<div class="envelopes">
+<button class="env" data-env="fun"><span>✉</span><b>La légère</b><small>Pour rigoler</small></button>
+<button class="env" data-env="perso"><span>✉</span><b>La personnelle</b><small>Pour te découvrir</small></button>
+<button class="env" data-env="coeur"><span>♡</span><b>La sincère</b><small>Pour aller plus loin</small></button>
+</div>
+<div id="letter" class="letter hidden"><small>TON PETIT DÉFI</small><h3 id="letterQuestion"></h3><textarea id="letterAnswer" placeholder="Seulement si tu as envie de répondre…"></textarea><button id="saveLetter">Garder ma réponse ♡</button></div>
+<button class="next" data-to="p5">On avance →</button>
+</div></section>
+
+<section class="screen" id="p5"><div class="panel">
+<small>04 · PARLONS UN PEU DE LIENS</small><h2>Ce qui compte vraiment.</h2><p>Quelques questions un peu plus personnelles. Pas de pression, tu peux passer celles que tu veux.</p>
+<label>Qu'est-ce qui te donne envie de t'attacher à quelqu'un ?</label><textarea data-k="attachement"></textarea>
+<label>Pour toi, à quoi ressemble une belle relation ?</label><textarea data-k="relation"></textarea>
+<label>Qu'est-ce qui peut te faire perdre confiance ?</label><textarea data-k="confiance"></textarea>
+<label>Tu préfères quelqu'un qui te ressemble ou quelqu'un qui te complète ? Pourquoi ?</label><textarea data-k="ressemble"></textarea>
+<label>Quelle attention, même toute simple, peut te toucher ?</label><textarea data-k="attention"></textarea>
+<label>Tu crois davantage au feeling immédiat ou à une complicité qui se construit ?</label><textarea data-k="feeling"></textarea>
+<button class="next" data-to="p6">Une petite pause s'impose →</button>
+</div></section>
+
+<section class="screen" id="p6"><div class="panel pause">
+<small>05 · MOMENT DE PAUSE</small><div class="pause-icon">☕</div><h2>On souffle un peu.</h2>
+<p>Après toutes ces questions, tu mérites bien une petite pause. Installe-toi confortablement et lance la vidéo quand tu veux.</p>
+<video controls playsinline preload="metadata" poster="assets/moment-pause-poster.webp">
+<source src="assets/moment-de-pause.mp4" type="video/mp4">Ton navigateur ne prend pas en charge cette vidéo.</video>
+<p class="hand">Ne cherche pas forcément de sens. Profite du moment. 😂</p>
+<button class="next" data-to="p7">Reprendre notre petite aventure →</button>
+</div></section>
+
+<section class="screen" id="p7"><div class="panel">
+<small>06 · ET SI ON SE DÉCOUVRAIT ?</small><h2>Imaginons une sortie sympa.</h2>
+<p>Si on décidait de se voir, voici quelques idées. Rien n'est réservé : on choisira ensemble ce qui nous tente et la date qui t'arrange.</p>
+<div class="activity-grid">
+<button class="activity" data-k="sortie" data-v="Le Louvre"><span>🏛️</span><b>Le Louvre</b><small>Se balader, découvrir les œuvres et choisir notre préférée.</small></button>
+<button class="activity" data-k="sortie" data-v="L’Aquarium de Paris"><span>🐠</span><b>L'Aquarium de Paris</b><small>Poissons, méduses et ambiance apaisante.</small></button>
+<button class="activity" data-k="sortie" data-v="Balade Tuileries et quais de Seine"><span>🌆</span><b>Tuileries & quais de Seine</b><small>Marcher, discuter et prendre quelques photos.</small></button>
+<button class="activity" data-k="sortie" data-v="Un café ou un goûter"><span>☕</span><b>Un café cosy</b><small>Discuter sans voir le temps passer.</small></button>
+<button class="activity" data-k="sortie" data-v="Un restaurant"><span>🍝</span><b>Un bon restaurant</b><small>Parce que bien manger, c'est important.</small></button>
+<button class="activity" data-k="sortie" data-v="Une surprise à choisir ensemble"><span>🎁</span><b>Surprise</b><small>On choisit une activité ensemble.</small></button>
+</div>
+<label>Une date qui t'arrangerait ? (même approximative)</label><input type="date" data-k="dateSortie">
+<label>Plutôt à quel moment ?</label><div class="choices"><button data-k="moment" data-v="En journée">☀️ En journée</button><button data-k="moment" data-v="En fin d'après-midi">🌇 Fin d'après-midi</button><button data-k="moment" data-v="En soirée">🌙 En soirée</button><button data-k="moment" data-v="À définir ensemble">À définir ensemble</button></div>
+<label>Une autre idée de sortie ?</label><textarea data-k="ideeSortie" placeholder="Je suis ouvert à tes propositions…"></textarea>
+<div id="scenario" class="scenario">Ton petit programme apparaîtra ici. ♡</div>
+<button class="next" data-to="p8">À toi de me poser des questions →</button>
+</div></section>
+
+<section class="screen" id="p8"><div class="panel">
+<small>07 · À TON TOUR DE ME QUESTIONNER</small><h2>La curiosité, ça marche dans les deux sens.</h2><p>Je t'ai posé pas mal de questions, alors voici ton espace à toi.</p>
+<label>Qu'est-ce que tu aimerais savoir sur Nathan ?</label><textarea data-k="questionNathan" placeholder="Une question, même complètement random…"></textarea>
+<label>Quelque chose que tu aimerais me raconter et que je ne t'ai pas demandé ?</label><textarea data-k="raconter" placeholder="Je t'écoute…"></textarea>
+<label>Un sujet dont tu pourrais parler pendant des heures ?</label><input data-k="passion" placeholder="Une passion, un sujet, une obsession…">
+<div class="hand">Promis, je ne juge pas les réponses bizarres. Enfin… j'essaierai. 😭</div>
+<button class="next" data-to="p9">La dernière page →</button>
+</div></section>
+
+<section class="screen" id="p9"><div class="panel">
+<small>08 · UN DERNIER PETIT MOT</small><h2>Et maintenant, tu en as envie ?</h2>
+<p>Avant de te laisser choisir, j'ai envie de te dire un truc sincèrement : j'ai vraiment envie de te connaître. Tu me plais déjà, et je vais être honnête… physiquement, je te trouve magnifique. Mais j'ai surtout envie de découvrir la personne derrière ce joli sourire, apprendre ce qui te fait rire, ce qui te passionne et tout ce qui te rend unique.</p>
+<p>Et puis, en te connaissant, tu as réussi à me donner seulement ton mail mdr. 😭 Moi je veux ton Snap, ton Insta, ton numéro… bon, ta plaque d'immatriculation, on va peut-être éviter 😂. Plus sérieusement, seulement ce que tu as envie de partager, évidemment.</p>
+<p>Si j'ai fait les choses en grand avec ce petit site, c'est parce que j'avais envie de trouver une façon originale de te montrer que tu m'intéresses. Alors, Priscilla… est-ce que ça te dit qu'on discute, qu'on apprenne à se connaître et qu'on voie où ça nous mène ?</p>
+<label>Est-ce que tu aimerais qu'on continue à discuter et voir où ça nous mène ?</label>
+<div class="choices"><button data-k="suite" data-v="Oui, apprenons à nous connaître">💗 Oui, avec plaisir</button><button data-k="suite" data-v="Pourquoi pas, tranquillement">🌷 Pourquoi pas, doucement</button><button data-k="suite" data-v="Je préfère rester amis">🤝 Je préfère rester amis</button><button data-k="suite" data-v="Je ne sais pas encore">💭 Je ne sais pas encore</button></div>
+<label>Et si tu es partante, on peut même s'appeler. Ça te dirait ?</label>
+<div class="choices"><button data-k="appel" data-v="Oui, avec plaisir">📞 Oui, avec plaisir</button><button data-k="appel" data-v="Un autre jour">🗓️ Un autre jour</button><button data-k="appel" data-v="Je préfère les messages pour le moment">💬 Messages pour le moment</button><button data-k="appel" data-v="Pas pour le moment">Pas pour le moment</button></div>
+<label>Un dernier mot pour moi ?</label><textarea data-k="dernierMot" placeholder="À toi le dernier mot…"></textarea>
+<button class="next" data-to="p10">Voir ton petit récapitulatif →</button>
+</div></section>
+
+<section class="screen" id="p10"><div class="panel final">
+<small>09 · TON PETIT RÉCAP'</small><div class="heart">♡</div><h2>Merci d'être arrivée jusqu'ici, Priscilla.</h2>
+<p>Voici tes réponses réunies. Fais une capture d'écran ou copie-les pour me les envoyer si tu en as envie. Rien n'est transmis automatiquement.</p>
+<div id="summary"></div><button id="copy">Copier mes réponses</button><button class="next" id="restart">Recommencer ↺</button>
+<p class="hand">Merci pour ta curiosité. — Nathan ♡</p>
+</div></section>
+</main>
+<audio id="audio" loop></audio><div id="toast" role="status"></div><script src="script.js"></script>
+</body></html>

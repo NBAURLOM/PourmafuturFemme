@@ -1,0 +1,8 @@
+MÉDIAS INTÉGRÉS
+================
+Les médias fournis sont déjà intégrés au site :
+- singe-surprise.webp : image révélée après le clic sur la surprise.
+- moment-de-pause.mp4 : vidéo de la scène « Moment de pause ».
+- moment-pause-poster.webp : image d'aperçu de la vidéo.
+
+Garde ces fichiers dans le dossier assets si tu déplaces ou publies le site.
